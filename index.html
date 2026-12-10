@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandro Gallina</title>
+    <meta name="description" content="Sandro Gallina">
+    <!-- Icona della scheda: una X chiara su quadrato grigio Hematite (SVG incorporato, nessun file extra) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2355575A'/%3E%3Ctext x='32' y='47' font-family='Arial,sans-serif' font-size='44' font-weight='bold' text-anchor='middle' fill='%23F0EFEB'%3EX%3C/text%3E%3C/svg%3E">
+	
+	<style>
+        body {
+            margin: 0;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Sfondo: PANTONE 11-4201 Cloud Dancer */
+            background: #F0EFEB;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: normal;
+            margin: 0;
+            /* Testo principale: PANTONE 17-5800 Hematite */
+            color: #55575A;
+        }
+
+        .job {
+            margin-top: 25px;
+        }
+
+        .job a {
+            /* Trasformiamo il link in un blocco flessibile in colonna */
+            display: flex;
+            flex-direction: column;
+            gap: 8px; /* Gestisce lo spazio tra le righe in modo pulito */
+            
+            text-decoration: none;
+            transition: color 0.2s ease;
+            cursor: pointer;
+        }
+
+        /* Stile della prima riga (es. Team Leader) */
+        .job-title {
+            color: #8C8E93;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Stile della seconda riga (es. Senior C++ Software Engineer) */
+        .job-sub {
+            color: #8C8E93;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Stile della terza riga (es. @) */
+        .job-at {
+            color: #8C8E93;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Stile della quarta riga (es. Leica Geosystems) */
+        .job-leica {
+            color: #8C8E93;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Stile della quinta riga (es. part of) */
+        .job-partof {
+            color: #8C8E93;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Stile della sesta riga (es. Hexagon) */
+        .job-hexagon {
+            color: #8C8E93;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        /* Al passaggio del mouse cambiano colore insieme */
+        .job a:hover .job-title,
+        .job a:hover .job-sub,
+        .job a:hover .job-leica,
+        .job a:hover .job-hexagon {
+            color: #55575A;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div>
+        <h1>Sandro Gallina</h1>
+
+        <div class="job">
+            <a href="https://www.linkedin.com/in/sandrogallina/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <span class="job-title">Team Leader</span>
+                <span class="job-sub">Senior C++ Software Engineer</span>
+            </a>
+            <span class="job-at">@</span>
+            <a href="https://leica-geosystems.com/en-gb/products/mobile-mapping-systems/hardware/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <span class="job-leica">Leica Geosystems</span>
+            </a>
+            <span class="job-partof">part of</span>
+            <a href="https://hexagon.com/products/product-groups/mobile-mapping-systems"
+               target="_blank"
+               rel="noopener noreferrer">
+                <span class="job-hexagon">Hexagon</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
